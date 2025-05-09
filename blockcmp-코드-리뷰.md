@@ -3,10 +3,10 @@
 
 ---
 
-### 📄 Wiki 3: `blockcmp 코드 리뷰`
+## 📄 Wiki 3: `blockcmp 코드 리뷰`
 
 ```markdown
-# 🔍 blockcmp 코드 리뷰
+### 🔍 blockcmp 코드 리뷰
 
 > 구현된 `blockcmp()` 함수의 구조와 출력 결과를 검토하는 단계
 
